@@ -10,13 +10,13 @@ window.APP_CONFIG = {
   allowedDomain: "bsjisa.ms.kr",
 
   // 게임 실행용 Vercel 주소 (매뉴얼 4단계에서 만든 두 번째 프로젝트 주소, 끝에 / 꼭 붙이기)
-  playBase: "https://game-gellery-site.vercel.app/",
+  playBase: "https://happy1-game-gellery-site.vercel.app/",
 
   // Firebase 웹 앱 설정 (매뉴얼 5단계에서 복사한 값으로 바꾸기)
   firebase: {
-    apiKey: "AIzaSyDYFnPLm0_EAStYmsxFA8Z79IT2qNbZQF8",
-    authDomain: "happy-game-gallery.firebaseapp.com",
-    projectId: "happy-game-gallery",
-    appId: "1:118296371007:web:05313c8b1766afa8c47d8a"
+    apiKey: "AIzaSyD_cJKnSUlEgvAB7aU2igmVGsVEkzJEq1M",
+    authDomain: "happy-game-gallery-2494a.firebaseapp.com",
+    projectId: "happy-game-gallery-2494a",
+    appId: "1:274392422955:web:0df81c2f0a3e71dadc286e"
   }
 };
