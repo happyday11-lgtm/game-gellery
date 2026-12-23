@@ -10,7 +10,7 @@ window.APP_CONFIG = {
   allowedDomain: "bsjisa.ms.kr",
 
   // 게임 실행용 Vercel 주소 (매뉴얼 4단계에서 만든 두 번째 프로젝트 주소, 끝에 / 꼭 붙이기)
-  playBase: "https://https://game-gellery-site.vercel.app/",
+  playBase: "https://game-gellery-site.vercel.app/",
 
   // Firebase 웹 앱 설정 (매뉴얼 5단계에서 복사한 값으로 바꾸기)
   firebase: {
